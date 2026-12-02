@@ -38,7 +38,7 @@
   },
   "homepage": "https://github.com/rogerchappel/postmaker-skill#readme",
   "engines": {
-    "node": ">=20 <25"
+    "node": ">=20 <26"
   },
   "files": [
     "bin/",
