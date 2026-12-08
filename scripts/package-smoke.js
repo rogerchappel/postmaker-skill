@@ -13,6 +13,11 @@ const files = new Set(pack.files.map((file) => file.path));
 const required = [
   "bin/postmaker-skill.js",
   "src/index.js",
+  "scripts/check-engine-lock.js",
+  "scripts/check.js",
+  "scripts/package-smoke.js",
+  "test/index.test.js",
+  "test/node-support.test.js",
   "fixtures/release-evidence.json",
   "SKILL.md",
   "README.md",
