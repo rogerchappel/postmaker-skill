@@ -4,7 +4,7 @@
 
 ## Supported Node.js versions
 
-This project supports Node.js 20, 22, and 24. The package engine range is `>=20 <26`; CI runs the full test and check suite on each supported major.
+This project supports Node.js 20, 22, 24, and 25. The package engine range is `>=20 <26`; CI runs the full test and check suite on each supported major.
 
 ## Quickstart
 
